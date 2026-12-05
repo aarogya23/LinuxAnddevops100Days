@@ -1,0 +1,32 @@
+# ---------------------------------------------
+# 100 Days of DevOps - .gitignore
+# ---------------------------------------------
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Keep the sanitized Day 8 sample log (useful demonstration output)
+!Day-08-Process-Monitoring/logs/system-monitor.log
+
+# Compiled Java bytecode (rebuild with: javac TextToBinary.java)
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE folders
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets (never commit these)
+.env
+*.pem
+*.key

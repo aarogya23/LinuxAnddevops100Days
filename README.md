@@ -123,7 +123,7 @@ Days **09–100** are placeholders. I will add each day's folder and notes only 
 ## 📂 Repository Structure
 
 ```text
-100-Days-of-DevOps/
+LinuxAnddevops100Days/
 │
 ├── README.md
 ├── .gitignore
@@ -166,8 +166,8 @@ Days **09–100** are placeholders. I will add each day's folder and notes only 
 4. Run the scripts on your own machine:
 
 ```bash
-git clone https://github.com/aarogya23/100-Days-of-DevOps.git
-cd 100-Days-of-DevOps
+git clone https://github.com/aarogya23/LinuxAnddevops100Days.git
+cd LinuxAnddevops100Days
 
 # Day 5 – process monitoring script
 cd Day-05-Process-Management

@@ -1,6 +1,6 @@
 # Day 08 – Linux Process Management & System Monitoring
 
-[⬅️ Day 07](../Day-07-Package-Management/README.md) | [🏠 Main README](../README.md)
+[⬅️ Day 07](../Day-07-Package-Management/README.md) | [🏠 Main README](../README.md) | [Day 09 ➡️](../Day-09-Docker-Fundamentals/README.md)
 
 ## Overview
 
@@ -326,4 +326,4 @@ Day 8 brought together everything I learned about processes so far. I can now in
 
 ---
 
-[⬅️ Day 07](../Day-07-Package-Management/README.md) | [🏠 Main README](../README.md)
+[⬅️ Day 07](../Day-07-Package-Management/README.md) | [🏠 Main README](../README.md) | [Day 09 ➡️](../Day-09-Docker-Fundamentals/README.md)

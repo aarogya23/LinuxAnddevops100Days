@@ -1,6 +1,6 @@
 # 🚀 100 Days of DevOps Challenge
 
-![Progress](https://img.shields.io/badge/Progress-8%2F100%20days-blue)
+![Progress](https://img.shields.io/badge/Progress-9%2F100%20days-blue)
 ![OS](https://img.shields.io/badge/OS-Linux%20Mint%2022.3-87CF3E?logo=linuxmint&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
 
@@ -48,7 +48,7 @@ I started with **Linux fundamentals**, because Linux is one of the most importan
 
 ## 🛠️ Technologies and Tools
 
-These are the tools I have actually used so far (Days 1–8):
+These are the tools I have actually used so far (Days 1–9):
 
 | Category | Tools |
 | --- | --- |
@@ -60,16 +60,17 @@ These are the tools I have actually used so far (Days 1–8):
 | Networking | `ip`, `ping`, `nslookup`, `dig`, `ss`, `curl`, `wget`, `traceroute` |
 | Programming | Java (OpenJDK 17: `javac`, `java`) |
 | Other software | Arduino IDE (AppImage) |
+| Containers | Docker (Docker Desktop), Nginx image |
 | Version control | Git & GitHub |
 
 ---
 
 ## 📅 Daily Progress
 
-**Progress: 8 / 100 days completed (8%)**
+**Progress: 9 / 100 days completed (9%)**
 
 ```text
-[████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 8%
+[█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 9%
 ```
 
 | Day | Topic | Status | Folder |
@@ -82,11 +83,12 @@ These are the tools I have actually used so far (Days 1–8):
 | 06 | Linux Networking Fundamentals | ✅ Completed | [Day-06-Linux-Networking](./Day-06-Linux-Networking/README.md) |
 | 07 | Linux Package Management | ✅ Completed | [Day-07-Package-Management](./Day-07-Package-Management/README.md) |
 | 08 | Linux Process Management & System Monitoring | ✅ Completed | [Day-08-Process-Monitoring](./Day-08-Process-Monitoring/README.md) |
-| 09–100 | *To be announced* | 🔜 Upcoming | — |
+| 09 | Docker Fundamentals & Containerization | ✅ Completed | [Day-09-Docker-Fundamentals](./Day-09-Docker-Fundamentals/README.md) |
+| 10–100 | *To be announced* | 🔜 Upcoming | — |
 
 ---
 
-## ✅ Completed Days (1–8)
+## ✅ Completed Days (1–9)
 
 | Day | What I did |
 | :---: | --- |
@@ -98,19 +100,20 @@ These are the tools I have actually used so far (Days 1–8):
 | 06 | IP addresses, interfaces, `ping`, DNS lookups, routing table, listening ports, HTTP headers with `curl` |
 | 07 | APT package management, installed OpenJDK 17, built and debugged a `TextToBinary` Java mini project |
 | 08 | Deeper process inspection, `htop`, `pgrep`, jobs, signals, priorities, and a `system-monitor.sh` report script |
+| 09 | Docker basics: troubleshot Docker Desktop, contexts, `docker info`, ran `hello-world`, deployed Nginx with port mapping |
 
 ---
 
 ## 🗺️ Upcoming Learning Roadmap
 
-Days **09–100** are placeholders. I will add each day's folder and notes only **after** I complete it.
+Days **10–100** are placeholders. I will add each day's folder and notes only **after** I complete it.
 
 <details>
-<summary>Click to view Days 09–100</summary>
+<summary>Click to view Days 10–100</summary>
 
 | Days | Status |
 | --- | --- |
-| Day 09 – Day 20 | 🔜 Upcoming |
+| Day 10 – Day 20 | 🔜 Upcoming |
 | Day 21 – Day 40 | 🔜 Upcoming |
 | Day 41 – Day 60 | 🔜 Upcoming |
 | Day 61 – Day 80 | 🔜 Upcoming |
@@ -147,11 +150,13 @@ LinuxAnddevops100Days/
 │   ├── mini-project/
 │   │   └── TextToBinary.java
 │   └── README.md
-└── Day-08-Process-Monitoring/
-    ├── scripts/
-    │   └── system-monitor.sh
-    ├── logs/
-    │   └── system-monitor.log  # sanitized sample output
+├── Day-08-Process-Monitoring/
+│   ├── scripts/
+│   │   └── system-monitor.sh
+│   ├── logs/
+│   │   └── system-monitor.log  # sanitized sample output
+│   └── README.md
+└── Day-09-Docker-Fundamentals/
     └── README.md
 ```
 
@@ -187,7 +192,7 @@ chmod +x scripts/system-monitor.sh
 
 ## 🌱 Learning Outcomes (So Far)
 
-After the first 8 days, I can:
+After the first 9 days, I can:
 
 - Navigate the Linux filesystem confidently using absolute and relative paths
 - Create, read, move, rename, and delete files and directories
@@ -198,6 +203,7 @@ After the first 8 days, I can:
 - Inspect network interfaces, test connectivity, and query DNS
 - Install, remove, and inspect software with APT
 - Compile and run a Java program from the terminal
+- Run containers with Docker, map ports, and serve a web page with Nginx
 - Write simple Bash scripts and save their output to log files with `>`
 - Read error messages and fix my own mistakes (typos, wrong paths, missing semicolons)
 
